@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://bw6ywpc07ubfu"]
+
+[ext_resource type="PackedScene" uid="uid://ck8msiod6148o" path="res://43-gun-_obj/Gun _obj/Gun.dae" id="1_5txf0"]
+[ext_resource type="Script" uid="uid://c7n31eyixv61w" path="res://player.gd" id="1_rhrn2"]
+[ext_resource type="PackedScene" uid="uid://cky8vo63p5y08" path="res://sprite_3d.tscn" id="2_e83b4"]
+[ext_resource type="Texture2D" uid="uid://cb7a8wql1kwii" path="res://magic_03.png" id="2_rhrn2"]
+[ext_resource type="PackedScene" uid="uid://b7ct1vmuj65bb" path="res://animal-beaver.glb" id="4_peo6w"]
+[ext_resource type="Script" uid="uid://nc2rbrea7ckm" path="res://personagem.gd" id="5_0oukn"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_rhrn2"]
+data = PackedVector3Array(-7.5, -0.5, 7.5, -7.5, -0.5, -7.5, -7.5, 0.5, -7.5, 7.5, -0.5, -7.5, -7.5, -0.5, -7.5, -7.5, -0.5, 7.5, -7.5, 0.5, -7.5, -7.5, -0.5, -7.5, 7.5, -0.5, -7.5, -7.5, 0.5, -7.5, -7.5, 0.5, 7.5, -7.5, -0.5, 7.5, -7.5, -0.5, 7.5, -7.5, 0.5, 7.5, 7.5, 0.5, 7.5, 7.5, 0.5, 7.5, -7.5, 0.5, 7.5, -7.5, 0.5, -7.5, -7.5, -0.5, 7.5, 7.5, -0.5, 7.5, 7.5, -0.5, -7.5, 7.5, 0.5, 7.5, 7.5, -0.5, 7.5, -7.5, -0.5, 7.5, 7.5, -0.5, -7.5, 7.5, -0.5, 7.5, 7.5, 0.5, 7.5, 7.5, -0.5, -7.5, 7.5, 0.5, -7.5, -7.5, 0.5, -7.5, -7.5, 0.5, -7.5, 7.5, 0.5, -7.5, 7.5, 0.5, 7.5, 7.5, 0.5, 7.5, 7.5, 0.5, -7.5, 7.5, -0.5, -7.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e83b4"]
+size = Vector3(0.66552734, 0.39086914, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_peo6w"]
+data = PackedVector3Array(-0.5, -2.5811157, 7.463745, -0.5, -2.5811157, -7.463745, -0.5, 2.5811157, -7.463745, 0.5, -2.5811157, -7.463745, -0.5, -2.5811157, -7.463745, -0.5, -2.5811157, 7.463745, -0.5, 2.5811157, -7.463745, -0.5, -2.5811157, -7.463745, 0.5, -2.5811157, -7.463745, -0.5, 2.5811157, -7.463745, -0.5, 2.5811157, 7.463745, -0.5, -2.5811157, 7.463745, -0.5, -2.5811157, 7.463745, -0.5, 2.5811157, 7.463745, 0.5, 2.5811157, 7.463745, 0.5, 2.5811157, 7.463745, -0.5, 2.5811157, 7.463745, -0.5, 2.5811157, -7.463745, -0.5, -2.5811157, 7.463745, 0.5, -2.5811157, 7.463745, 0.5, -2.5811157, -7.463745, 0.5, 2.5811157, 7.463745, 0.5, -2.5811157, 7.463745, -0.5, -2.5811157, 7.463745, 0.5, -2.5811157, -7.463745, 0.5, -2.5811157, 7.463745, 0.5, 2.5811157, 7.463745, 0.5, -2.5811157, -7.463745, 0.5, 2.5811157, -7.463745, -0.5, 2.5811157, -7.463745, -0.5, 2.5811157, -7.463745, 0.5, 2.5811157, -7.463745, 0.5, 2.5811157, 7.463745, 0.5, 2.5811157, 7.463745, 0.5, 2.5811157, -7.463745, 0.5, -2.5811157, -7.463745)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0oukn"]
+size = Vector3(1, 1.3474121, 1.8193359)
+
+[node name="Node3D" type="Node3D" unique_id=219522153]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1816203373]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D" unique_id=1619742834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17681885, 0, 0)
+size = Vector3(15, 1, 15)
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1248659436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17681885, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_rhrn2")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=547620572]
+transform = Transform3D(1, 0, 0, 0, 0.13827425, 0.990394, 0, -0.990394, 0.13827425, 0, 47.0301, 0)
+light_energy = 7.495
+
+[node name="player" type="CharacterBody3D" parent="." unique_id=1951766755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.59476316, 0)
+script = ExtResource("1_rhrn2")
+decal_scene = ExtResource("2_e83b4")
+
+[node name="Gun" parent="player" unique_id=430859905 instance=ExtResource("1_5txf0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44335926, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=720620999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.068603516, 0.40413153, 0)
+shape = SubResource("BoxShape3D_e83b4")
+
+[node name="camera" type="Camera3D" parent="player" unique_id=1482103636]
+transform = Transform3D(0.13389967, 0, 0.9909949, 0, 1, 0, -0.9909949, 0, 0.13389967, -0.18397737, 0.56553817, 0.14990449)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="player" unique_id=1467176308]
+
+[node name="TextureRect" type="TextureRect" parent="player/CanvasLayer" unique_id=1576841486]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.5
+offset_top = -21.5
+offset_right = 20.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_rhrn2")
+expand_mode = 1
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=363792014]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D2" unique_id=1243327406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.820154, 2.0811157, -0.72766113)
+size = Vector3(1, 5.1622314, 14.92749)
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D2" unique_id=305548922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.820154, 2.0811157, -0.72766113)
+shape = SubResource("ConcavePolygonShape3D_peo6w")
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=463145672]
+transform = Transform3D(-0.011767995, 0.37550628, 0.92674524, 0.9995093, 0.03132363, 1.0102481e-09, -0.029029021, 0.9262904, -0.37569058, 0, 3.0475287, 0)
+light_energy = 5.0
+
+[node name="personagem" type="CharacterBody3D" parent="." unique_id=1767489122 groups=["inimigo"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.3554525)
+script = ExtResource("5_0oukn")
+
+[node name="animal-beaver2" parent="personagem" unique_id=775330682 instance=ExtResource("4_peo6w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48837733, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="personagem" unique_id=452724046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1997283, -0.14314175)
+shape = SubResource("BoxShape3D_0oukn")

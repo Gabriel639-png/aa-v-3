@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cky8vo63p5y08"]
+
+[ext_resource type="Texture2D" uid="uid://bdo3w03ahx7qj" path="res://smite.jpeg" id="1_7s03t"]
+
+[node name="Sprite3D" type="Sprite3D" unique_id=43733272]
+texture = ExtResource("1_7s03t")

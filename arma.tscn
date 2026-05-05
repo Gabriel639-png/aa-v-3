@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bbs5iob35eseb"]
+
+[ext_resource type="Script" uid="uid://ccxbohl4x8m1a" path="res://character_body_3d.gd" id="1_bftl6"]
+[ext_resource type="PackedScene" uid="uid://ck8msiod6148o" path="res://43-gun-_obj/Gun _obj/Gun.dae" id="2_47or8"]
+[ext_resource type="Texture2D" uid="uid://cb7a8wql1kwii" path="res://magic_03.png" id="3_wlgde"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bmbf3"]
+size = Vector3(0.6446533, 0.4300537, 1)
+
+[node name="Node3D" type="Node3D" unique_id=1825827686]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1392257740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.917182, 0)
+script = ExtResource("1_bftl6")
+
+[node name="Gun" parent="CharacterBody3D" unique_id=430859905 instance=ExtResource("2_47or8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.9713778, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1882066772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.089660645, -2.9281356, 0)
+shape = SubResource("BoxShape3D_bmbf3")
+
+[node name="camera" type="Camera3D" parent="CharacterBody3D" unique_id=118825946]
+transform = Transform3D(0.07297706, 0, 0.99733365, 0, 1, 0, -0.99733365, 0, 0.07297706, 0, -2.853433, 0.22989285)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="CharacterBody3D" unique_id=1703904513]
+
+[node name="TextureRect" type="TextureRect" parent="CharacterBody3D/CanvasLayer" unique_id=1539203849]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_wlgde")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
